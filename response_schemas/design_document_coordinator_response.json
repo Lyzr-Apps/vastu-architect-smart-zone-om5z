@@ -1,0 +1,176 @@
+{
+  "agent_name": "Design Document Coordinator",
+  "agent_id": "69a111a0d3d2bd59cbfef2c8",
+  "description": "Coordinates sub-agents to analyze requirements, apply vastu principles, and generate the final design document; aggregates all outputs into a cohesive professional document",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "document_title": "string",
+    "version": "string",
+    "generated_date": "string",
+    "executive_summary": {
+      "project_name": "string",
+      "project_type": "string",
+      "plot_area": "string",
+      "orientation": "string",
+      "compliance_score": "number",
+      "key_highlights": [
+        "string"
+      ]
+    },
+    "project_specifications": {
+      "plot_details": "string",
+      "room_summary": "string",
+      "budget_overview": "string",
+      "constraints": "string"
+    },
+    "vastu_compliance_report": {
+      "overall_score": "number",
+      "assessment": "string",
+      "section_scores": [
+        {
+          "section": "string",
+          "score": "number",
+          "details": "string"
+        }
+      ]
+    },
+    "layout_recommendations": [
+      {
+        "room_type": "string",
+        "placement": "string",
+        "direction": "string",
+        "area_sqft": "string",
+        "vastu_reasoning": "string",
+        "compliance_status": "string"
+      }
+    ],
+    "directional_analysis": {
+      "north": "string",
+      "south": "string",
+      "east": "string",
+      "west": "string",
+      "northeast": "string",
+      "northwest": "string",
+      "southeast": "string",
+      "southwest": "string",
+      "center": "string"
+    },
+    "element_balance": {
+      "earth": "string",
+      "water": "string",
+      "fire": "string",
+      "air": "string",
+      "space": "string"
+    },
+    "dos_and_donts": {
+      "dos": [
+        "string"
+      ],
+      "donts": [
+        "string"
+      ]
+    },
+    "remedies": [
+      {
+        "issue": "string",
+        "remedy": "string",
+        "priority": "string"
+      }
+    ],
+    "conclusion": "string",
+    "next_steps": [
+      "string"
+    ],
+    "revision_notes": "string"
+  },
+  "example_response": {
+    "document_title": "sample string",
+    "version": "sample string",
+    "generated_date": "sample string",
+    "executive_summary": {
+      "project_name": "sample string",
+      "project_type": "sample string",
+      "plot_area": "sample string",
+      "orientation": "sample string",
+      "compliance_score": 0,
+      "key_highlights": [
+        "sample string"
+      ]
+    },
+    "project_specifications": {
+      "plot_details": "sample string",
+      "room_summary": "sample string",
+      "budget_overview": "sample string",
+      "constraints": "sample string"
+    },
+    "vastu_compliance_report": {
+      "overall_score": 0,
+      "assessment": "sample string",
+      "section_scores": [
+        {
+          "section": "sample string",
+          "score": 0,
+          "details": "sample string"
+        }
+      ]
+    },
+    "layout_recommendations": [
+      {
+        "room_type": "sample string",
+        "placement": "sample string",
+        "direction": "sample string",
+        "area_sqft": "sample string",
+        "vastu_reasoning": "sample string",
+        "compliance_status": "sample string"
+      }
+    ],
+    "directional_analysis": {
+      "north": "sample string",
+      "south": "sample string",
+      "east": "sample string",
+      "west": "sample string",
+      "northeast": "sample string",
+      "northwest": "sample string",
+      "southeast": "sample string",
+      "southwest": "sample string",
+      "center": "sample string"
+    },
+    "element_balance": {
+      "earth": "sample string",
+      "water": "sample string",
+      "fire": "sample string",
+      "air": "sample string",
+      "space": "sample string"
+    },
+    "dos_and_donts": {
+      "dos": [
+        "sample string"
+      ],
+      "donts": [
+        "sample string"
+      ]
+    },
+    "remedies": [
+      {
+        "issue": "sample string",
+        "remedy": "sample string",
+        "priority": "sample string"
+      }
+    ],
+    "conclusion": "sample string",
+    "next_steps": [
+      "sample string"
+    ],
+    "revision_notes": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
